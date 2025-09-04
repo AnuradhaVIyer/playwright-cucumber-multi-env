@@ -1,0 +1,213 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-login-functionality-on-sauce-demo;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful Login with Valid Credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1372885600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the Sauce Demo login page",
+            "match": {
+              "location": "src\\steps\\goto-home.ts:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2035068899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter \"standard_user\" as username",
+            "match": {
+              "location": "src\\steps\\login-step.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177223300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I enter \"secret_sauce\" as password",
+            "match": {
+              "location": "src\\steps\\login-step.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55265299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I click the \"Login\" button",
+            "match": {
+              "location": "src\\steps\\login-step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 302371599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "I should be logged in successfully and see the products page title",
+            "match": {
+              "location": "src\\steps\\login-step.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106852600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 133223800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 321599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-login-functionality-on-sauce-demo;unsuccessful-login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Unsuccessful Login with Invalid Credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 500967500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "I am on the Sauce Demo login page",
+            "match": {
+              "location": "src\\steps\\goto-home.ts:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 418612599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I enter \"invalid_user\" as username",
+            "match": {
+              "location": "src\\steps\\login-step.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 89520000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I enter \"wrong_password\" as password",
+            "match": {
+              "location": "src\\steps\\login-step.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58862599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click the \"Login\" button",
+            "match": {
+              "location": "src\\steps\\login-step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 89427100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I should see an error message \"Epic sadface: Username and password do not match any user in this service\"",
+            "match": {
+              "location": "src\\steps\\login-step.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51117799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 67547299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-login-functionality-on-sauce-demo",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Login Functionality on Sauce Demo",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]

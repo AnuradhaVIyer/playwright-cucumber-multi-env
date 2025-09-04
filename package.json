@@ -1,0 +1,34 @@
+{
+  "name": "playwright-cucumber-ts-framework",
+  "version": "1.0.0",
+  "description": "Playwright Cucumber framework with env and BrowserStack support",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "test:dev": "cross-env ENV_FILE=.env.dev npx cucumber-js",
+    "test:local": "npm run test",
+    "test:bs": "BROWSERSTACK_RUN=true npm run test",
+    "report": "allure generate allure-results",
+    "run:report": "allure generate allure-results --clean && allure open",
+    "testpw:dev": "cross-env ENV_FILE=.env.dev playwright test",
+    "testpw:e2e": "cross-env ENV_FILE=.env.e2e playwright test",
+    "testpw:uat": "cross-env ENV_FILE=.env.uat playwright test"
+  },
+  "dependencies": {
+    "allure-js-commons": "^2.1.0",
+    "cucumber": "^6.0.7",
+    "dotenv": "^17.2.1",
+    "playwright": "^1.53.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/cucumber": "^7.0.3",
+    "@types/node": "^20.12.7",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.3.3",
+    "allure-playwright": "^3.3.3",
+    "cross-env": "^7.0.3"
+  }
+}
